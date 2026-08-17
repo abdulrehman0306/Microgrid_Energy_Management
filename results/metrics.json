@@ -1,0 +1,65 @@
+{
+  "train": {
+    "mae_kw": 13.45,
+    "r2": 0.9672
+  },
+  "test": {
+    "mae_kw": 26.71,
+    "r2": 0.8889
+  },
+  "gap_closed_pct": 74.58,
+  "summary": [
+    {
+      "controller": "No battery",
+      "annual_cost_eur": 79473.73,
+      "grid_import_kwh": 333152.2,
+      "grid_export_kwh": 13470.1,
+      "self_consumption_pct": 92.06,
+      "self_sufficiency_pct": 31.7,
+      "battery_throughput_kwh": 0.0,
+      "equivalent_full_cycles": 0.0,
+      "unserved_energy_kwh": 0.0,
+      "saving_vs_no_battery_eur": 0.0,
+      "saving_pct": 0.0
+    },
+    {
+      "controller": "Rule based",
+      "annual_cost_eur": 73800.86,
+      "grid_import_kwh": 335744.4,
+      "grid_export_kwh": 9769.2,
+      "self_consumption_pct": 94.24,
+      "self_sufficiency_pct": 31.16,
+      "battery_throughput_kwh": 128493.0,
+      "equivalent_full_cycles": 80.3,
+      "unserved_energy_kwh": 0.0,
+      "saving_vs_no_battery_eur": 5672.87,
+      "saving_pct": 7.14
+    },
+    {
+      "controller": "Machine learning",
+      "annual_cost_eur": 69092.55,
+      "grid_import_kwh": 336080.3,
+      "grid_export_kwh": 5289.3,
+      "self_consumption_pct": 96.88,
+      "self_sufficiency_pct": 31.1,
+      "battery_throughput_kwh": 239056.9,
+      "equivalent_full_cycles": 149.4,
+      "unserved_energy_kwh": 0.0,
+      "saving_vs_no_battery_eur": 10381.18,
+      "saving_pct": 13.06
+    },
+    {
+      "controller": "Optimal (perfect foresight)",
+      "annual_cost_eur": 67487.56,
+      "grid_import_kwh": 335431.4,
+      "grid_export_kwh": 2699.7,
+      "self_consumption_pct": 98.41,
+      "self_sufficiency_pct": 31.23,
+      "battery_throughput_kwh": 279717.3,
+      "equivalent_full_cycles": 174.8,
+      "unserved_energy_kwh": 0.0,
+      "saving_vs_no_battery_eur": 11986.17,
+      "saving_pct": 15.08
+    }
+  ]
+}

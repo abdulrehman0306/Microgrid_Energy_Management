@@ -1,0 +1,5 @@
+controller,annual_cost_eur,grid_import_kwh,grid_export_kwh,self_consumption_pct,self_sufficiency_pct,battery_throughput_kwh,equivalent_full_cycles,unserved_energy_kwh,saving_vs_no_battery_eur,saving_pct
+No battery,79473.73,333152.2,13470.1,92.06,31.7,0.0,0.0,0.0,0.0,0.0
+Rule based,73800.86,335744.4,9769.2,94.24,31.16,128493.0,80.3,0.0,5672.87,7.14
+Machine learning,69092.55,336080.3,5289.3,96.88,31.1,239056.9,149.4,0.0,10381.18,13.06
+Optimal (perfect foresight),67487.56,335431.4,2699.7,98.41,31.23,279717.3,174.8,0.0,11986.17,15.08
